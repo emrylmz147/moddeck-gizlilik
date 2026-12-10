@@ -67,7 +67,8 @@ ve emote görselleri 7TV'den indirilir. Bir kanalın Blerp sayfası olup olmadı
 gönderilir; Blerp sayfasını açarsanız sayfa Blerp'in kendisidir ve Blerp'in politikası geçerlidir.
 
 **Bağlantılar.** Sohbetteki bir bağlantıya dokunursanız sayfa, Kick oturumunuzdan ayrı ve iz bırakmayan bir
-tarayıcı alanında açılır; o sitenin politikası geçerlidir. Bağlantılar siz dokunmadan açılmaz.
+tarayıcı alanında açılır; Windows'ta bağlantı varsayılan tarayıcınızda açılır. Her iki durumda o sitenin politikası
+geçerlidir. Bağlantılar siz dokunmadan açılmaz.
 
 **Uygulama durum dosyası.** Uygulama açılışta ve açıkken belirli aralıklarla GitHub'da herkese açık, imzalı küçük
 bir durum dosyasını indirir (uygulamanın kullanılabilir olup olmadığı, en düşük sürüm, engellenmiş hesaplar). Bu
@@ -174,8 +175,9 @@ not ModDeck's.
 images are downloaded from 7TV. To find out whether a channel has a Blerp page, the channel name is sent to Blerp;
 if you open the Blerp page, it is Blerp's own page and Blerp's policy applies.
 
-**Links.** If you tap a link in chat, the page opens in a private browser area separate from your Kick session; that
-site's policy applies. Links are never opened without your tap.
+**Links.** If you tap a link in chat, the page opens in a private browser area separate from your Kick session; on
+Windows the link opens in your default browser. In both cases that site's policy applies. Links are never opened
+without your tap.
 
 **App status file.** At launch and periodically while open, the app downloads a small signed public status file from
 GitHub (whether the app may be used, the minimum version, blocked accounts). No information about you is sent with
